@@ -1,0 +1,10 @@
+2026-03-25 20:52:26,756 - INFO - AI Engine успешно инициализирован.
+2026-03-25 20:52:31,789 - INFO - Запрос пользователя: привет...
+2026-03-25 20:52:32,360 - ERROR - Критическая ошибка при генерации: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-25 20:53:56,619 - INFO - AI Engine успешно инициализирован.
+2026-03-25 20:54:03,330 - INFO - Запрос пользователя: привет...
+2026-03-25 20:54:03,904 - ERROR - Критическая ошибка при генерации: 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-25 20:54:08,375 - INFO - Запрос пользователя: эээ...
+2026-03-25 20:54:08,597 - ERROR - Критическая ошибка при генерации: 400 * GenerateContentRequest.model: unexpected model name format
+
